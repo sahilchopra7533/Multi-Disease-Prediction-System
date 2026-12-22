@@ -109,6 +109,13 @@ The training script uses an 80/20 stratified train/test split and compares four 
 
 ## Screenshots
 
-![Multi-Disease Prediction System application showcase](assets/github-showcase.jpg)
+### Fever prediction form
+![Fever prediction form](assets/Screenshot%202026-12-21%20215316.png)
 
-The showcase includes the fever input form and example low-risk and high-risk outputs. This is an educational demonstration using synthetic data, not a medical device or diagnostic tool. Its probabilities are not clinically validated and must not guide treatment or health decisions.
+### Fever prediction result
+![Fever prediction result](assets/Screenshot%202026-12-21%20215333.png)
+
+### Additional application view
+![Multi-Disease Prediction System](assets/Screenshot%202026-12-21%20215419.png)
+
+These screenshots show the application interface and example model outputs. This is an educational demonstration using synthetic data, not a medical device or diagnostic tool. Its probabilities are not clinically validated and must not guide treatment or health decisions.
