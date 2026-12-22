@@ -106,3 +106,9 @@ The training script uses an 80/20 stratified train/test split and compares four 
 
 **Sahil Chopra**  
 [GitHub Profile](https://github.com/sahilchopra7533)
+
+## Screenshots
+
+![Multi-Disease Prediction System application showcase](assets/github-showcase.jpg)
+
+The showcase includes the fever input form and example low-risk and high-risk outputs. This is an educational demonstration using synthetic data, not a medical device or diagnostic tool. Its probabilities are not clinically validated and must not guide treatment or health decisions.
